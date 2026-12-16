@@ -1,0 +1,82 @@
+{
+  "last_node_id": 4,
+  "last_link_id": 3,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "LoadImage",
+      "pos": [80, 160],
+      "size": [315, 314],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "outputs": [
+        { "name": "IMAGE", "type": "IMAGE", "links": [1], "slot_index": 0 },
+        { "name": "MASK", "type": "MASK", "links": null }
+      ],
+      "properties": { "Node name for S&R": "LoadImage" },
+      "widgets_values": ["anime_oc_keyframe.jpg", "image"]
+    },
+    {
+      "id": 2,
+      "type": "Kling45AnimeSakugaStudio",
+      "pos": [450, 120],
+      "size": [480, 470],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [
+        { "name": "character_keyframe_image", "type": "IMAGE", "link": 1 }
+      ],
+      "outputs": [
+        { "name": "video_url", "type": "STRING", "links": null },
+        { "name": "local_mp4_path", "type": "STRING", "links": null },
+        { "name": "task_id", "type": "STRING", "links": [2], "slot_index": 2 },
+        { "name": "compiled_sakuga_prompt", "type": "STRING", "links": [3], "slot_index": 3 }
+      ],
+      "properties": { "Node name for S&R": "Kling45AnimeSakugaStudio" },
+      "widgets_values": [
+        "2D Theatrical Japanese Sakuga (Hand-Drawn Cel, Zero 3D CGI)",
+        "Silver-haired swordsman in crimson haori stays strictly on screen-left; armored rival stays on screen-right across every cut.",
+        "[00:00-00:03] Low-angle wide shot on rain-soaked temple tiles: swordsman lowers center of gravity, thumb clicks katana guard open, raindrops trembling on steel.",
+        "[00:03-00:08] Explosive whip-pan dash with elongated 2D hand-drawn smear frames and shattered water splash arcs as he crosses the courtyard in three frames.",
+        "[00:08-00:11] 2-frame high-contrast black-and-white monochrome impact flash as blades collide, radial spark burst and shockwave ring clearing the rain.",
+        "[00:11-00:15] Tight close-up settle as crimson haori snaps in the wind, chest breathing, sheathing blade with a crisp metallic click.",
+        "Calm, resolute Japanese male voice: \"これが新時代の作画——一撃で決める！\" with heavy rain, steel clash, and thunder foley.",
+        "480p",
+        15,
+        "16:9",
+        "",
+        "",
+        true
+      ]
+    },
+    {
+      "id": 3,
+      "type": "Kling45DraftTo1080P",
+      "pos": [990, 160],
+      "size": [380, 170],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [
+        { "name": "draft_task_id", "type": "STRING", "link": 2 }
+      ],
+      "outputs": [
+        { "name": "video_1080p_url", "type": "STRING", "links": null },
+        { "name": "local_1080p_mp4_path", "type": "STRING", "links": null },
+        { "name": "upgrade_task_id", "type": "STRING", "links": null }
+      ],
+      "properties": { "Node name for S&R": "Kling45DraftTo1080P" },
+      "widgets_values": ["", false, "", true]
+    }
+  ],
+  "links": [
+    [1, 1, 0, 2, 0, "IMAGE"],
+    [2, 2, 2, 3, 0, "STRING"]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {},
+  "version": 0.4
+}
