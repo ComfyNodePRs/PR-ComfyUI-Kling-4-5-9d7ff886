@@ -56,6 +56,7 @@ git clone https://github.com/apimodels/ComfyUI-Kling-4-5.git
 ## Related Kling 4.5 Studios, Prompts & Benchmarks
 
 - **Interactive 2D Anime & Sakuga Browser Studio (4 OC Keyframes + 30s Demo)**: [apimodels.app/kling-4-5-anime](https://apimodels.app/kling-4-5-anime)
+- **Hugging Face Interactive Static Space (4-Beat Builder & Live BYOK Runner)**: [huggingface.co/spaces/apimodels/Kling-4-5-Anime-45s-Video-Generator](https://huggingface.co/spaces/apimodels/Kling-4-5-Anime-45s-Video-Generator)
 - **Kling 4.5 ComfyUI Local Node & Open-Weight Alternatives Guide**: [apimodels.app/kling-4-5-comfyui](https://apimodels.app/kling-4-5-comfyui)
 - **Higgsfield Kling 4.5 Pay-As-You-Go Alternative (No Monthly Wipeout)**: [apimodels.app/compare/higgsfield-kling-4-5-alternative](https://apimodels.app/compare/higgsfield-kling-4-5-alternative)
 - **553 Verified X Creator Prompts & Open CC BY 4.0 Dataset**: [apimodels.app/kling-4-5-prompts](https://apimodels.app/kling-4-5-prompts)
