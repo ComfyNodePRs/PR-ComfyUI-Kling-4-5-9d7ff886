@@ -5,7 +5,7 @@
 Zero-dependency **ComfyUI custom nodes** for Kuaishou's **Kling 4.5** (officially released in English as **Kling 4.5 Preview**, model IDs `kling-4.5` and permanent alias `kling-4.5-preview`) — bringing **3–45 second single-pass native-audio video**, **ComfyUI `IMAGE` tensor First/Last Frame control**, **4-Beat 2D Anime Sakuga fight prompting**, and **frame-locked 480p-to-1080p `draft_task_id` promotion** directly into any local or cloud ComfyUI canvas with **0 GB local VRAM overhead**.
 
 > **Is Kling 4.5 open-source (local `.safetensors` / GGUF weights)?**
-> No. Kuaishou's **Kling 4.5 (Kling 4.5 Preview)** is a proprietary commercial model — there are **no downloadable `.safetensors` or GGUF checkpoints** to run offline on a local RTX 3090/4090. Anyone claiming a "100% offline Kling 4.5 checkpoint" is distributing fake files or older open-weight models. `ComfyUI-Kling-4-5` runs inside your local ComfyUI graph (Mac, Windows, or Linux with 0 GB GPU VRAM) and executes inference via [APIMODELS (`apimodels.app`)](https://apimodels.app/models/kling-4.5) with pay-as-you-go billing (`$0.065/s` 480p Sample, `$0.195` for a 3s draft — covered by the `$0.20` signup trial credit, `$0.00` on failed tasks, no monthly subscription or enterprise account required).
+> No. Kuaishou's **Kling 4.5 (Kling 4.5 Preview)** is a proprietary commercial model — there are **no downloadable `.safetensors` or GGUF checkpoints** to run offline on a local RTX 3090/4090. Anyone claiming a "100% offline Kling 4.5 checkpoint" is distributing fake files or older open-weight models. `ComfyUI-Kling-4-5` (and our unified multi-model suite [`ComfyUI-APIMODELS`](https://github.com/apimodels/ComfyUI-APIMODELS)) runs inside your local ComfyUI graph (Mac, Windows, or Linux with 0 GB GPU VRAM) and executes inference via [APIMODELS (`apimodels.app`)](https://apimodels.app/models/kling-4.5) with pay-as-you-go billing (**`$0.04165/s` 480p Sample & `$0.16745/s` 1080p through Dec 21, 2026 — 15% below Kling's official API price**; `$0.125` for a 3s draft covered by the `$0.20` signup trial credit, `$0.00` on failed tasks, no monthly subscription or enterprise account required; regular `$0.065/s` & `$0.25/s`).
 
 ---
 
@@ -42,14 +42,15 @@ git clone https://github.com/apimodels/ComfyUI-Kling-4-5.git
 
 ## Transparent Pay-As-You-Go Pricing & Sample-First Savings (`$0.00` on Failures)
 
-| Workflow Tier | Resolution & Audio | Rate (USD) | 3s Smoke Test | 15s Clip | 45s Max Single-Pass |
-| :--- | :--- | :---: | :---: | :---: | :---: |
-| **480p Sample Mode** (`resolution: "480p"`) | 480p 24fps + 44.1 kHz stereo audio | **$0.065 / s** | **$0.195** *(covered by $0.20 signup credit)* | **$0.975** | **$2.925** |
-| **1080p Direct Final** (`resolution: "1080p"`) | 1080p 24fps + 44.1 kHz stereo audio | **$0.25 / s** | $0.75 | $3.75 | $11.25 |
-| **14-Day Frame-Locked Upgrade** (`draft_task_id`) | Promotes winning 480p draft to 1080p | **$0.25 / s** | $0.75 | $3.75 | $11.25 |
+| Workflow Tier | Resolution & Audio | Promo Rate (through Dec 21, 15% below official) | Regular Rate | 3s Smoke Test | 15s Clip | 45s Max Single-Pass |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| **480p Sample Mode** (`resolution: "480p"`) | 480p 24fps + 44.1 kHz stereo audio | **$0.04165 / s** | $0.065 / s | **$0.125** *(fits $0.20 trial)* | **$0.6248** | **$1.8743** |
+| **1080p Direct Final** (`resolution: "1080p"`) | 1080p 24fps + 44.1 kHz stereo audio | **$0.16745 / s** | $0.25 / s | $0.5024 | $2.5118 | $7.5353 |
+| **14-Day Frame-Locked Upgrade** (`draft_task_id`) | Promotes winning 480p draft to 1080p | **$0.16745 / s** | $0.25 / s | $0.5024 | $2.5118 | $7.5353 |
 
-- **3-Take Audition Math (15s clip)**: 3 × 480p drafts (`$2.925`) + 1 × 1080p upgrade (`$3.75`) = **$6.675** vs **$11.25** all-1080p (**saves 40.7%**).
-- **10-Take Commercial/Anime Batch (15s clip)**: 10 × 480p drafts (`$9.75`) + 1 × 1080p upgrade (`$3.75`) = **$13.50** vs **$37.50** all-1080p (**saves 64.0%**).
+- **3-Take Audition Math (15s clip, Promo)**: 3 × 480p drafts (`$1.8743`) + 1 × 1080p upgrade (`$2.5118`) = **$4.39** vs **$7.54** all-1080p (**saves 41.8%**).
+- **10-Take Commercial/Anime Batch (15s clip, Promo)**: 10 × 480p drafts (`$6.2475`) + 1 × 1080p upgrade (`$2.5118`) = **$8.76** vs **$25.12** all-1080p (**saves 65.1%**).
+- **Pricing & Free Trial Guides**: [Is Kling 4.5 Free? ($0.20 Credit)](https://apimodels.app/access/kling-4-5-free) · [Kling 4.5 API Pricing vs fal.ai](https://apimodels.app/access/kling-4-5-api-pricing) · [7-Locale API Docs](https://apimodels.app/docs/kling-4-5) · [All-in-One `ComfyUI-APIMODELS` Suite](https://github.com/apimodels/ComfyUI-APIMODELS)
 
 ---
 
