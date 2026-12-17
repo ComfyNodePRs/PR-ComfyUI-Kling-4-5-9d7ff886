@@ -28,3 +28,9 @@ git clone https://github.com/apimodels/ComfyUI-Kling-4-5.git
 - **Kling 4.5 ComfyUI ローカル導入ガイド**：[apimodels.app/ja/kling-4-5-comfyui](https://apimodels.app/ja/kling-4-5-comfyui)
 - **Higgsfield 月額サブスク不要・従量課金比較**：[apimodels.app/ja/compare/higgsfield-kling-4-5-alternative](https://apimodels.app/ja/compare/higgsfield-kling-4-5-alternative)
 - **日本人クリエイター178事例を含む X 実測553プロンプト集**：[apimodels.app/kling-4-5-prompts](https://apimodels.app/kling-4-5-prompts)
+
+
+## 2-Stage Manga-to-Anime & 10-Term Sakuga Playbook (v1.1.0)
+- **Interactive 2D Anime & 52K JSON Director Studio**: https://apimodels.app/kling-4-5-anime (JA: https://apimodels.app/ja/kling-4-5-anime)
+- **2-Stage B&W Manga to Color Voiced Anime Studio ($0.167 Free Trial)**: https://apimodels.app/manga-to-anime (JA: https://apimodels.app/ja/manga-to-anime)
+- **Komiko vs DomoAI vs Vidu vs APIMODELS Cost Benchmark**: https://apimodels.app/compare/komiko-domoai-vidu-anime-alternative

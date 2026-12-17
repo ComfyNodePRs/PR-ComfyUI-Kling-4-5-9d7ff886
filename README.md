@@ -64,3 +64,9 @@ git clone https://github.com/apimodels/ComfyUI-Kling-4-5.git
 - **Kling 4.5 vs HappyWan (Wan 4.0) vs Seedance 2.5 (45s Benchmark)**: [apimodels.app/compare/kling-4-5-vs-happywan-vs-seedance-2-5](https://apimodels.app/compare/kling-4-5-vs-happywan-vs-seedance-2-5)
 - **Kling 4.5 Web Playground & REST API Docs**: [apimodels.app/models/kling-4.5](https://apimodels.app/models/kling-4.5) · [apimodels.app/docs/kling-4-5](https://apimodels.app/docs/kling-4-5)
 - **ChatGPT, Claude & Cursor Creator MCP Server**: [apimodels.app/mcp](https://apimodels.app/mcp)
+
+
+## 2-Stage Manga-to-Anime & 10-Term Sakuga Playbook (v1.1.0)
+- **Interactive 2D Anime & 52K JSON Director Studio**: https://apimodels.app/kling-4-5-anime (JA: https://apimodels.app/ja/kling-4-5-anime)
+- **2-Stage B&W Manga to Color Voiced Anime Studio ($0.167 Free Trial)**: https://apimodels.app/manga-to-anime (JA: https://apimodels.app/ja/manga-to-anime)
+- **Komiko vs DomoAI vs Vidu vs APIMODELS Cost Benchmark**: https://apimodels.app/compare/komiko-domoai-vidu-anime-alternative
